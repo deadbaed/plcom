@@ -263,7 +263,11 @@
                 "file": "/icons/ezidam.png",
                 "transparentBackground": true
             },
-            "link": null
+            "link": {
+                "uri": "https://git.philt3r.eu/phil/ezidam",
+                "label": "Source code",
+                "notAvailable": false
+            }
         },
         {
             "name": "pass4thewin",
